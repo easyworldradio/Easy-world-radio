@@ -1,0 +1,5 @@
+{
+  "name": "Easy World Radio V1. 2",
+  "description": "A minimalist, fast, globally-indexed radio app where users first pick a country, then a station, with easy favorite management and background playback.",
+  "requestFramePermissions": []
+}

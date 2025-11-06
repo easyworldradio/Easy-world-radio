@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy World Radio</title>
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0A84FF">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Easy World Radio">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=League+Gothic&display=swap" rel="stylesheet">
+    <script>
+      // IIFE to set the theme class on <html> before the page renders to prevent FOUC
+      (function() {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --color-primary: #0A84FF;
+        --color-primary-light: #389BFF;
+        --color-accent: #FF3B30;
+    
+        --color-bg: #F2F2F7;
+        --color-surface: #FFFFFF;
+        --color-search-bg: #E9E9EB;
+    
+        --color-text-primary: #1D1D1F;
+        --color-text-secondary: #6E6E73;
+        --color-divider: #E5E5EA;
+      }
+    
+      html.dark {
+        --color-primary: #0A84FF;
+        --color-primary-light: #389BFF;
+        --color-accent: #FF453A;
+    
+        --color-bg: #000000;
+        --color-surface: #1C1C1E;
+        --color-search-bg: #2C2C2E;
+    
+        --color-text-primary: #FFFFFF;
+        --color-text-secondary: #8E8E93;
+        --color-divider: #3A3A3C;
+      }
+    
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-text-primary);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              logo: ['League Gothic', 'sans-serif'],
+            },
+            fontSize: {
+              'logo': '22pt',
+            },
+            colors: {
+              primary: 'var(--color-primary)',
+              'primary-light': 'var(--color-primary-light)',
+              accent: 'var(--color-accent)',
+              'light-bg': 'var(--color-bg)',
+              'light-surface': 'var(--color-surface)',
+              'light-search-bg': 'var(--color-search-bg)',
+              'light-text-primary': 'var(--color-text-primary)',
+              'light-text-secondary': 'var(--color-text-secondary)',
+              'light-divider': 'var(--color-divider)',
+            },
+            keyframes: {
+              'fade-in-up': {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+            },
+            animation: {
+              'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
+              'spin-slow': 'spin 20s linear infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-light-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

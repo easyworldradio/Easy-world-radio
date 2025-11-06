@@ -1,0 +1,33 @@
+{
+  "name": "Easy World Radio",
+  "short_name": "Radio",
+  "description": "A minimalist, fast, globally-indexed radio app where users first pick a country, then a station, with easy favorite management and background playback.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0A84FF",
+  "icons": [
+    {
+      "src": "https://play-lh.googleusercontent.com/I0E2i2-f-2Vv2I_c5-A3aT_vq_A3rf2LgMyoEMNbT7r_9s3dZ3t0I41L-6-M-vrOUFc=w240-h480-rw",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://play-lh.googleusercontent.com/I0E2i2-f-2Vv2I_c5-A3aT_vq_A3rf2LgMyoEMNbT7r_9s3dZ3t0I41L-6-M-vrOUFc=w240-h480-rw",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "https://play-lh.googleusercontent.com/I0E2i2-f-2Vv2I_c5-A3aT_vq_A3rf2LgMyoEMNbT7r_9s3dZ3t0I41L-6-M-vrOUFc=w240-h480-rw",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://play-lh.googleusercontent.com/I0E2i2-f-2Vv2I_c5-A3aT_vq_A3rf2LgMyoEMNbT7r_9s3dZ3t0I41L-6-M-vrOUFc=w240-h480-rw",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
